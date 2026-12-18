@@ -5,9 +5,9 @@ services:
   # To make things easier, rename the windows in chrome
   flood-app:
     ports:
-      - "9229:9229"
-    command: sh -c "node --inspect-brk=0.0.0.0 index.js"
+      - "127.0.0.1:9229:9229"
+    command: sh -c "node --inspect-brk=0.0.0.0:9229 index.js"
   # flood-service:
   #   ports:
-  #     - "9228:9229"
-  #   command: sh -c "node --inspect-brk=0.0.0.0 index.js"
+  #     - "127.0.0.1:9228:9229"
+  #   command: sh -c "node --inspect-brk=0.0.0.0:9229 index.js"
